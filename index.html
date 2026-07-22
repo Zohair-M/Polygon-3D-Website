@@ -4,7 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My 3D Space Portfolio</title>
+    <!-- Links the CSS directly using a relative path -->
     <link rel="stylesheet" href="./src/style.css">
+
+    <!-- Import Map: Tells the browser natively where to find "three" without a bundler -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script>
   </head>
   <body>
     <!-- Background 3D Canvas -->
@@ -13,7 +23,7 @@
     <!-- HTML Content Overlays -->
     <main>
       <header>
-        <h1>Zo</h1>
+        <h1>Mohammed Zohair</h1>
         <p>High School Developer & Creative Builder</p>
       </header>
 
@@ -52,6 +62,7 @@
       </footer>
     </main>
 
+    <!-- Loads main.js as a native ES6 module -->
     <script type="module" src="./src/main.js"></script>
   </body>
 </html>
