@@ -1,3 +1,5 @@
+import './style.css';
+
 import * as THREE from 'three';
 // Imports the custom profile texture and planet texture
 import heroImage from './assets/hero.png';
